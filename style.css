@@ -94,3 +94,9 @@ footer {
         padding: 18px;
     }
 }
+
+/* Цвет электронной почты */
+section a {
+    color: #333;
+    text-decoration: none;
+}

@@ -1,3 +1,4 @@
+/* Основные настройки страницы */
 body {
     margin: 0;
     font-family: Arial, sans-serif;
@@ -5,6 +6,7 @@ body {
     color: #333;
 }
 
+/* Шапка сайта */
 header {
     background-color: #67436f;
     color: white;
@@ -12,6 +14,7 @@ header {
     padding: 40px;
 }
 
+/* Навигационное меню */
 nav {
     margin-bottom: 25px;
 }
@@ -27,6 +30,7 @@ nav a:hover {
     text-decoration: underline;
 }
 
+/* Основные разделы */
 section {
     background-color: white;
     margin: 25px auto;
@@ -35,13 +39,58 @@ section {
     border-radius: 12px;
 }
 
+/* Заголовки разделов */
 h2 {
     color: #67436f;
 }
 
+/* Фотография на странице «Обо мне» */
+.about-photo {
+    text-align: center;
+    padding: 20px;
+}
+
+.about-photo img {
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+
+/* Раздел «Моё вдохновение» */
+.inspiration {
+    text-align: center;
+}
+
+.inspiration img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 12px;
+}
+
+/* Нижняя часть сайта */
 footer {
     background-color: #67436f;
     color: white;
     text-align: center;
     padding: 15px;
+}
+
+/* Адаптация для мобильных устройств */
+@media (max-width: 600px) {
+    header {
+        padding: 25px 10px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+        font-size: 16px;
+    }
+
+    section {
+        width: 85%;
+        padding: 18px;
+    }
 }

@@ -12,6 +12,21 @@ header {
     padding: 40px;
 }
 
+nav {
+    margin-bottom: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 8px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
 section {
     background-color: white;
     margin: 25px auto;

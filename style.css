@@ -1,128 +1,62 @@
-/* Основные настройки страницы */
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background-color: #f4f0f5;
-    color: #333;
-}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-/* Шапка сайта */
-header {
-    background-color: #67436f;
-    color: white;
-    text-align: center;
-    padding: 40px;
-}
+    <title>Контакты дизайнера — связь, проекты и сотрудничество</title>
 
-/* Навигационное меню */
-nav {
-    margin-bottom: 25px;
-}
+    <meta name="description" content="Свяжитесь со мной по вопросам графического дизайна и разработки интерфейсов. Открыта к учебным проектам, новым идеям и творческому сотрудничеству в дизайне.">
 
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 0 8px;
-    font-size: 18px;
-}
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-nav a:hover {
-    text-decoration: underline;
-}
+    <header>
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="about.html">Обо мне</a>
+            <a href="projects.html">Мои работы</a>
+            <a href="contacts.html">Контакты</a>
+        </nav>
 
-/* Основные разделы */
-section {
-    background-color: white;
-    margin: 25px auto;
-    padding: 25px;
-    width: 75%;
-    border-radius: 12px;
-}
+        <h1>Контакты</h1>
+        <p>Связь со мной</p>
+    </header>
 
-/* Заголовки разделов */
-h2 {
-    color: #67436f;
-}
+    <section>
+        <h2>Общая информация</h2>
+        <p>Я открыта к новым творческим идеям,
+        учебным проектам и сотрудничеству.</p>
+    </section>
 
-/* Фотография на странице «Обо мне» */
-.about-photo {
-    text-align: center;
-    padding: 20px;
-}
+    <section>
+        <h2>Мои направления</h2>
+        <p>Графический дизайн, разработка интерфейсов,
+        создание визуальных материалов.</p>
+    </section>
 
-.about-photo img {
-    width: 250px;
-    max-width: 100%;
-    height: auto;
-    border-radius: 15px;
-}
+    <section>
+        <h2>Инструменты</h2>
+        <p>Adobe Illustrator, Figma и Adobe Photoshop.</p>
+    </section>
 
-/* Раздел «Моё вдохновение» */
-.inspiration {
-    text-align: center;
-}
+    <section>
+        <h2>Электронная почта</h2>
+        <p>
+            <a href="mailto:anodinava@yandex.ru">
+                anodinava@yandex.ru
+            </a>
+        </p>
+    </section>
 
-.inspiration img {
-    width: 100%;
-    max-width: 500px;
-    height: auto;
-    border-radius: 12px;
-}
+    <footer>
+        <p>© 2026 Моё портфолио</p>
 
-/* Нижняя часть сайта */
-footer {
-    background-color: #67436f;
-    color: white;
-    text-align: center;
-    padding: 15px;
-}
+        <button class="contact-button">Связаться со мной</button>
+    </footer>
 
-/* Кнопка связи */
-.contact-button {
-    background-color: #ffffff;
-    color: #67436f;
-    border: 2px solid #ffffff;
-    padding: 12px 28px;
-    border-radius: 25px;
-    font-size: 16px;
-    font-family: inherit;
-    font-weight: bold;
-    cursor: pointer;
-    transition: all 0.3s ease;
-}
+    <script src="js/script.js"></script>
 
-/* Эффект при наведении */
-.contact-button:hover {
-    background-color: #e8dce9;
-    border-color: #e8dce9;
-    transform: translateY(-3px);
-}
-
-/* Эффект при нажатии */
-.contact-button:active {
-    transform: scale(0.97);
-}
-
-/* Адаптация для мобильных устройств */
-@media (max-width: 600px) {
-    header {
-        padding: 25px 10px;
-    }
-
-    nav a {
-        display: inline-block;
-        margin: 6px;
-        font-size: 16px;
-    }
-
-    section {
-        width: 85%;
-        padding: 18px;
-    }
-}
-
-/* Цвет электронной почты */
-section a {
-    color: #333;
-    text-decoration: none;
-}
+</body>
+</html>

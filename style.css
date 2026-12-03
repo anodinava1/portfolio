@@ -77,6 +77,32 @@ footer {
     padding: 15px;
 }
 
+/* Кнопка связи */
+.contact-button {
+    background-color: #ffffff;
+    color: #67436f;
+    border: 2px solid #ffffff;
+    padding: 12px 28px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-family: inherit;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Эффект при наведении */
+.contact-button:hover {
+    background-color: #e8dce9;
+    border-color: #e8dce9;
+    transform: translateY(-3px);
+}
+
+/* Эффект при нажатии */
+.contact-button:active {
+    transform: scale(0.97);
+}
+
 /* Адаптация для мобильных устройств */
 @media (max-width: 600px) {
     header {
